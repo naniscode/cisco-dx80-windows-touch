@@ -1,0 +1,5 @@
+*.exe
+platform-tools/
+platform-tools.zip
+*.log
+*.status.txt
