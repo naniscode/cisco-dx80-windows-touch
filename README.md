@@ -1,6 +1,8 @@
 # Cisco DX80 Touch for Windows
 Use the Android-based Cisco DX80 as a real touchscreen for Windows over HDMI, with a USB data cable. An independent, unofficial community project.
 
+<img width="445" height="315" alt="image" src="https://github.com/user-attachments/assets/4c50afc3-9f50-4ff7-b3c0-502c174a1f6d" />
+
 ## Quick start (Windows 10/11)
 1. Connect HDMI and USB-A to USB-B (printer-style data cable) from PC to DX80. Select HDMI and make DX80 the only active Windows display.
 2. Download the release ZIP, extract everything into a permanent folder, then double-click **Start DX80 Touch.cmd**. Google's official Android Platform Tools download automatically. If the DX80 asks to authorize USB debugging, approve only your trusted PC and run setup again.
