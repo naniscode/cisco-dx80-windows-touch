@@ -1,4 +1,7 @@
 # Cisco DX80 Touch for Windows
+
+> **New: [Control Center v2.0.0](https://github.com/naniscode/cisco-dx80-windows-touch/releases/tag/v2.0.0)** adds physical backlight brightness, screen-only power toggle and a unified tray controller. [V2 setup and source](v2/README.md). The instructions below are for the original v1 touch-only release.
+
 Use the Android-based Cisco DX80 as a real touchscreen for Windows over HDMI, with a USB data cable. An independent, unofficial community project.
 
 <img width="445" height="315" alt="image" src="https://github.com/user-attachments/assets/4c50afc3-9f50-4ff7-b3c0-502c174a1f6d" />
